@@ -40,20 +40,20 @@ export function Hero() {
       <GeometricPattern kind="grid" opacity={0.08} className="z-0" />
 
       <div className="relative z-10 grid h-[100svh] grid-cols-1 lg:grid-cols-12">
-        <div className="relative z-20 flex flex-col justify-end overflow-visible with-nav-offset pb-12 pt-20 lg:col-span-7 lg:pb-16 lg:pt-24 lg:pr-0">
+        <div className="relative z-20 flex flex-col justify-end overflow-visible with-nav-offset pb-12 pt-20 lg:col-span-8 lg:pb-16 lg:pt-24 lg:pr-4">
           <div className="mb-8 space-y-2">
             <p className="hero-meta text-label">{site.meta.lineA}</p>
             <p className="hero-meta text-label text-[var(--text-secondary)]">{site.meta.lineB}</p>
           </div>
 
-          <h1 className="hero-title mb-8 text-[var(--highlight)]">
-            <span className="block overflow-hidden pb-[0.08em]">
-              <span className="hero-title-word block whitespace-nowrap pr-[0.14em] font-display text-[clamp(3rem,8.2vw,9rem)] font-bold leading-[0.9] tracking-[-0.03em]">
+          <h1 className="hero-title mb-8 min-w-0 text-[var(--highlight)]">
+            <span className="block overflow-hidden pb-[0.12em]">
+              <span className="hero-title-word block whitespace-nowrap pr-[0.3em] font-display text-[clamp(2.4rem,5.8vw,8.25rem)] font-bold leading-[0.9] tracking-[-0.03em]">
                 KEERTHANAN
               </span>
             </span>
-            <span className="block overflow-hidden pb-[0.08em]">
-              <span className="hero-title-word block whitespace-nowrap pr-[0.14em] font-serif text-[clamp(3rem,8.2vw,9rem)] font-normal italic leading-[0.9] tracking-[-0.03em]">
+            <span className="block overflow-hidden pb-[0.12em]">
+              <span className="hero-title-word block whitespace-nowrap pr-[0.3em] font-serif text-[clamp(2.4rem,5.8vw,8.25rem)] font-normal italic leading-[0.9] tracking-[-0.03em]">
                 PS.
               </span>
             </span>
@@ -89,7 +89,7 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="hero-visual relative z-10 hidden items-stretch lg:col-span-5 lg:flex lg:min-h-full lg:pr-0">
+        <div className="hero-visual relative z-10 hidden items-stretch lg:col-span-4 lg:flex lg:min-h-full lg:pr-0">
           <div className="relative w-full overflow-hidden bg-[var(--bg-secondary)]">
             <GeometricPattern kind="blueprint" opacity={0.35} className="z-0" />
             <Image
